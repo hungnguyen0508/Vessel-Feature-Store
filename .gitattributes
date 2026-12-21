@@ -1,0 +1,23 @@
+# Line endings: this project's files run inside Linux containers,
+# so every text file is stored and checked out with LF (\n), even on Windows.
+* text=auto eol=lf
+
+# Windows-only scripts keep CRLF
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+
+# Binary files: never convert line endings or diff as text
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.ico     binary
+*.pdf     binary
+*.zip     binary
+*.gz      binary
+*.parquet binary
+*.avro    binary
+*.jar     binary
+*.pkl     binary
+*.joblib  binary
