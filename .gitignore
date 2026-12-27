@@ -2,3 +2,5 @@ CLAUDE.md
 docs
 .env
 data
+*.docx
+__pycache__
