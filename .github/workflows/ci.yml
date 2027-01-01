@@ -29,5 +29,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate docker compose
-        run: docker compose --env-file .env.example config -q
+        # Way 1
+      # - name: Validate docker compose
+        # run: |
+        #   cp .env.example .env
+        #   docker compose config -q
+        # Way 2
+      - name: Create.env from example
+        run: cp .env.example .env
+      - name: Validate docker compose 
+        run: docker compose config -q
