@@ -46,7 +46,7 @@ def download_holiday(url: str, file_name: str, overwrite: bool = False) -> Path:
 def collect_holiday(country:str, year:int, overwrite: bool = False) -> Path:
     RAW_DIR.mkdir(parents = True, exist_ok = True)
     file_name = f"{country}_{year}.json"
-    url = f"https://nagerholidays.com/api/v3/Holidays/{country}/{year}"
+    url = f"https://date.nager.at/api/v3/PublicHolidays/{year}/{country}"
     return download_holiday(url, file_name, overwrite)
 
 def main() -> None:
