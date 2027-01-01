@@ -1,0 +1,11 @@
+[tool.ruff]
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+# Real errors only (syntax, undefined names, unused imports), no style rules.
+# Listed explicitly because ruff's default set changes between versions.
+select = ["E4", "E7", "E9", "F"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]

@@ -9,7 +9,7 @@ import argparse
 import requests
 
 # reuse the month helpers and repo root from the trip collector (same folder)
-from data_collection import PROJECT_ROOT, parse_month, month_range
+from trip_collection import PROJECT_ROOT, parse_month, month_range
 
 BASE_URL = "https://archive-api.open-meteo.com/v1/archive"
 RAW_DIR = PROJECT_ROOT / "data" / "raw" / "weather"
